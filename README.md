@@ -1,6 +1,12 @@
 # guia6
 
-A new Flutter project.
+PARTICIPANTES DEL PROYECTO: 
+Barrios Tapia Justin Sebastian 
+Barrientos Paravicino Neptali
+Muñiz Fernandez Ludwin Anthony
+Andia Sullcaccori Jose Adelky
+Quispe Suca Yander Suker
+
 
 ## Getting Started
 
